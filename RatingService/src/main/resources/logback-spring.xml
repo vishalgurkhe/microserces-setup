@@ -1,0 +1,15 @@
+<configuration>
+
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <!-- Enable caller data to allow %M and %L -->
+        <encoder>
+			<pattern>%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %class:%L - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Enable caller data explicitly for the root logger -->
+    <root level="INFO">
+        <appender-ref ref="CONSOLE" />
+    </root>
+
+</configuration>
